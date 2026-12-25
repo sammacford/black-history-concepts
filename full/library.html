@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Library — Sam Mac Black History</title>
+<style>
+:root{--paper:#FFFEF8;--ink:#26221C;--red:#C8452C;--gold:#E9A426;--cream:#F6E8C9;--cream2:#FFF3D6;--muted:#6B5B4A;--tan:#8A5A2B;--green:#3E7A2A}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--paper);color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+.topbar{position:sticky;top:0;background:var(--paper);border-bottom:3px solid var(--ink);z-index:10}
+.topbar .wrap{display:flex;align-items:center;gap:10px;padding:10px 16px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:19px;text-decoration:none;color:var(--ink)}
+.logo .star{color:var(--red)}
+.pill{background:var(--gold);border:2px solid var(--ink);border-radius:999px;padding:3px 10px;font-weight:800;font-size:13px}
+nav.site{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}
+nav.site a{color:var(--ink);font-weight:700;text-decoration:none;font-size:14px}
+nav.site a:hover{text-decoration:underline}
+h1{font-size:34px;line-height:1.08;margin:22px 0 6px;font-family:Georgia,serif}
+.lede{font-size:17px;line-height:1.5;color:#3a322a;margin:0 0 12px}
+h2{font-size:26px;margin:26px 0 8px;font-family:Georgia,serif}
+.search{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:3px solid var(--ink);border-radius:14px;background:#fff}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.chips button{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:7px 13px;font:inherit;font-weight:800;cursor:pointer;font-size:14px}
+.chips button.on{background:var(--ink);color:#fff}
+.count{font-weight:800;font-size:15px;margin:8px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.card{border:3px solid var(--ink);border-radius:16px;overflow:hidden;background:#fff;cursor:pointer;text-align:left;font:inherit;padding:0;display:block;width:100%}
+.card .art{height:120px;display:flex;align-items:center;justify-content:center}
+.card .art svg{width:110px;height:110px}
+.card .body{display:block;padding:10px 12px}
+.card .title{display:block;font-size:16px;line-height:1.25;margin:0 0 4px;font-family:Georgia,serif;font-weight:700}
+.card .name{display:block;font-size:14px;font-weight:700;color:var(--muted);margin:0 0 6px}
+.card .tags{display:block;font-size:12px;font-weight:800}
+.card .tags span{display:inline-block;background:var(--cream2);border:1.5px solid var(--tan);border-radius:999px;padding:2px 8px;margin:0 4px 4px 0}
+.card .thisweek{display:inline-block;background:var(--red);color:#fff;border-radius:999px;padding:2px 8px;font-size:12px;font-weight:900;margin-bottom:6px}
+.preview{border:3px solid var(--ink);border-radius:16px;background:var(--cream2);padding:14px;margin-top:14px}
+.preview h3{margin:0 0 4px;font-family:Georgia,serif}
+.preview p{margin:0;line-height:1.55}
+.noresults{border:3px dashed var(--tan);border-radius:16px;padding:18px;text-align:center;font-size:16px;background:#fff;margin-top:12px}
+.tuesday{background:var(--cream);border:2px dashed var(--tan);border-radius:14px;padding:12px 14px;font-size:15px;margin:14px 0}
+footer{border-top:3px solid var(--ink);margin-top:30px;padding:18px 0 30px;color:var(--muted);font-size:14px;line-height:1.6}
+footer a{color:var(--ink)}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+<a class="logo" href="index.html"><span class="star">★</span> Sam Mac Black History</a>
+<span class="pill">Over 100 stories</span>
+<nav class="site" aria-label="Site">
+<a href="index.html">This Week</a>
+<a href="library.html">Library</a>
+<a href="ruby-bridges.html">Ruby&rsquo;s Story</a>
+<a href="parents.html">For Grown-Ups</a>
+</nav>
+</div></header>
+<main class="wrap">
+<h1>The Library</h1>
+<p class="lede">Over 100 stories at launch — every Black invention a story, plus the greats. Find a hero by name, by kind, or by reading level. Tap a cover to hear how its story begins.</p>
+<input class="search" id="q" type="search" placeholder="Search a hero, a story, or a word — try rocket, train, or light" oninput="applyFilters()" aria-label="Search stories">
+<div class="chips" role="group" aria-label="Kind of story">
+<button type="button" data-cat="all" class="on" onclick="setCat('all',this)">All stories</button>
+<button type="button" data-cat="great" onclick="setCat('great',this)">Great people</button>
+<button type="button" data-cat="inv" onclick="setCat('inv',this)">Inventions</button>
+</div>
+<div class="chips" role="group" aria-label="Reading level">
+<button type="button" data-band="all" class="on" onclick="setBand('all',this)">All ages</button>
+<button type="button" data-band="12" onclick="setBand('12',this)">Grades 1–2</button>
+<button type="button" data-band="34" onclick="setBand('34',this)">Grades 3–4</button>
+<button type="button" data-band="56" onclick="setBand('56',this)">Grades 5–6</button>
+</div>
+<p class="count" id="count"></p>
+<div class="grid" id="grid"></div>
+<div class="noresults" id="noresults" hidden>
+<b>No stories found.</b><br>Try another hero, or a word like <i>rocket</i>, <i>train</i>, or <i>light</i> — or clear the search to see all 112 stories.
+</div>
+<div class="preview" id="preview" hidden></div>
+<p class="tuesday"><strong>Ruby Bridges&rsquo; story is ready to read in full.</strong> The rest arrive one Tuesday at a time — each one read aloud, at three reading levels, with a test at the end. Stories still being written show as <b>Coming on a Tuesday</b> when you tap them.</p>
+<footer>
+<p><b>★ Sam Mac Black History</b> — Free for every child. Over 100 stories at launch · A new story every Tuesday.</p>
+<p><a href="index.html">Home</a> · <a href="library.html">Library</a> · <a href="ruby-bridges.html">Ruby&rsquo;s Story</a> · <a href="parents.html">For Grown-Ups</a></p>
+<p>Every story is checked against BlackPast and Smithsonian standards.</p>
+</footer>
+<!--MORE-->
+</main>
+</body>
+</html>
