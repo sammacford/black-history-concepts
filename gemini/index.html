@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sam Mac Black History — Free Black History Stories for Kids</title>
+<meta name="description" content="Free Black history stories for children in grades 1–6. One new narrated story every Tuesday. No charge, no accounts, no advertising.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#FFF6E8;color:#26221C;line-height:1.55}
+.band{height:8px;display:flex}.band span{flex:1}.band .g{background:#2F7D5B}.band .y{background:#E9A426}.band .r{background:#C8452C}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px 40px}
+header{display:flex;align-items:center;gap:12px;padding:18px 0 6px}
+.logo{width:52px;height:52px;flex:0 0 52px}
+header h1{font-size:22px;line-height:1.1;letter-spacing:-.2px}
+header h1 small{display:block;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#8A6D1B;margin-top:2px}
+.pill{margin-left:auto;background:#1F3A5F;color:#fff;font-weight:800;font-size:12px;padding:8px 12px;border-radius:999px;white-space:nowrap}
+.tagline{font-size:15px;color:#5B5346;margin:2px 0 18px}
+.hero{background:#fff;border:3px solid #26221C;border-radius:24px;overflow:hidden;box-shadow:6px 6px 0 #26221C}
+.hero .cover{display:block;width:100%;height:auto}
+.hero .body{padding:20px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#C8452C}
+.hero h2{font-size:34px;line-height:1.05;margin:6px 0 2px;letter-spacing:-.5px}
+.hero .who{font-size:17px;color:#5B5346;margin-bottom:12px}
+.levels{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.levels button{border:2px solid #26221C;background:#FFF6E8;color:#26221C;font-weight:800;font-size:14px;padding:8px 14px;border-radius:999px;cursor:pointer}
+.levels button[aria-pressed="true"]{background:#26221C;color:#FFF6E8}
+.play{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:64px;background:#C8452C;color:#fff;border:3px solid #26221C;border-radius:16px;font-size:22px;font-weight:900;cursor:pointer;box-shadow:0 4px 0 #26221C}
+.play:active{transform:translateY(2px);box-shadow:0 2px 0 #26221C}
+.play small{font-size:14px;font-weight:700}
+.tuesday{margin-top:12px;font-size:15px;font-weight:700;text-align:center}
+.tuesday span{color:#2F7D5B}
+.trust{text-align:center;font-size:13px;color:#5B5346;margin-top:6px}
+section{margin-top:34px}
+h2.sec{font-size:26px;letter-spacing:-.4px;margin-bottom:4px}
+.sub{color:#5B5346;font-size:15px;margin-bottom:14px}
+.steps{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.step{background:#fff;border:2px solid #26221C;border-radius:16px;padding:14px 10px;text-align:center}
+.step .n{font-size:26px;font-weight:900;color:#E9A426}
+.step b{display:block;font-size:15px;margin:2px 0}
+.step p{font-size:13px;color:#5B5346}
+.search{width:100%;min-height:52px;border:3px solid #26221C;border-radius:14px;padding:0 16px;font-size:17px;background:#fff;margin-bottom:10px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:14px}
+.chips button{flex:0 0 auto;border:2px solid #26221C;background:#fff;font-weight:800;font-size:14px;padding:8px 14px;border-radius:999px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:#E9A426}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:#fff;border:3px solid #26221C;border-radius:18px;overflow:hidden;cursor:pointer;text-align:left;padding:0;font-family:inherit;color:inherit}
+.card .art{height:120px;display:flex;align-items:center;justify-content:center}
+.card .art svg{width:76px;height:76px}
+.card .txt{padding:12px 12px 14px}
+.card h3{font-size:16px;line-height:1.15}
+.card .name{font-size:13px;color:#5B5346;font-weight:700;margin-top:2px}
+.card .tags{font-size:12px;font-weight:800;color:#2F7D5B;margin-top:6px}
+.card.hidden{display:none}
+.c1 .art{background:#FBE3D3}.c2 .art{background:#FDEEC3}.c3 .art{background:#DDEBD9}.c4 .art{background:#DCE9F7}.c5 .art{background:#F3DCE0}.c6 .art{background:#E7E0F5}.c7 .art{background:#FBE3D3}.c8 .art{background:#DDEBD9}.c9 .art{background:#FDEEC3}.c10 .art{background:#DCE9F7}
+.count{font-size:13px;color:#5B5346;margin-top:10px;text-align:center}
+.preview{margin-top:16px;background:#1F3A5F;color:#fff;border-radius:18px;padding:18px;border:3px solid #26221C}
+.preview h3{font-size:19px}
+.preview .hook{font-family:Georgia,serif;font-size:17px;font-style:italic;margin:8px 0}
+.preview p{font-size:14px;color:#D8E2F0}
+.story{background:#fff;border:3px solid #26221C;border-radius:24px;overflow:hidden;box-shadow:6px 6px 0 #26221C}
+.story .body{padding:20px}
+.storytext{font-family:Georgia,"Times New Roman",serif;font-size:19px;line-height:1.65}
+.storytext p{margin-bottom:14px}
+.factbox{margin:18px 0;background:#FFF1C9;border:2px dashed #8A6D1B;border-radius:14px;padding:14px 16px}
+.factbox h3{font-size:16px;margin-bottom:6px}
+.factbox li{margin-left:18px;font-size:15px;margin-bottom:4px}
+.quiz{margin-top:18px;border-top:3px solid #26221C;padding-top:16px}
+.quiz h3{font-size:21px}
+.q{font-size:18px;font-weight:700;margin:10px 0}
+.opt{display:block;width:100%;text-align:left;background:#FFF6E8;border:2px solid #26221C;border-radius:12px;padding:12px 14px;font-size:16px;margin-bottom:8px;cursor:pointer;font-family:inherit}
+.opt.correct{background:#CFE8D8;border-color:#2F7D5B}
+.opt.wrong{background:#F6D5CF;border-color:#C8452C}
+.opt:disabled{cursor:default}
+.feedback{font-weight:800;margin:6px 0 10px;min-height:24px}
+.nextbtn{background:#26221C;color:#fff;border:none;border-radius:12px;padding:12px 20px;font-size:16px;font-weight:800;cursor:pointer}
+.stars{font-size:34px;letter-spacing:4px;color:#E9A426;text-align:center;margin:8px 0}
+.finish{text-align:center}
+.finish p{font-size:17px;margin-bottom:12px}
+.finish .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.finish button{background:#C8452C;color:#fff;border:3px solid #26221C;border-radius:14px;padding:12px 18px;font-size:16px;font-weight:800;cursor:pointer}
+.finish button.ghost{background:#fff;color:#26221C}
+.tues{margin-top:34px;background:#2F7D5B;color:#fff;border:3px solid #26221C;border-radius:24px;padding:22px;text-align:center;box-shadow:6px 6px 0 #26221C}
+.tues h2{font-size:26px}
+.tues p{font-size:16px;margin-top:6px}
+footer{margin-top:34px;border-top:2px solid #D8CDB8;padding-top:16px;font-size:14px;color:#5B5346}
+footer b{color:#26221C}
+@media (max-width:420px){.hero h2{font-size:29px}.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="band" aria-hidden="true"><span class="g"></span><span class="y"></span><span class="r"></span></div>
+<div class="wrap">
+<header>
+<svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#E9A426"/><circle cx="32" cy="32" r="22" fill="#C8452C"/><path d="M32 14l3.5 10.5L46 28l-10.5 3.5L32 42l-3.5-10.5L18 28l10.5-3.5z" fill="#FFF6E8"/></svg>
+<h1>Sam Mac Black History<small>Stories for kids · Grades 1–6</small></h1>
+<span class="pill">100 stories</span>
+</header>
+<p class="tagline">True stories of Black heroes and Black inventions — told so a first grader can love them, and a family can read them together.</p>
+<div class="hero">
+<svg class="cover" viewBox="0 0 720 340" role="img" aria-label="Illustrated cover: a schoolhouse in the morning sun, with a path leading to its front door">
+<rect width="720" height="340" fill="#FDEEC3"/>
+<circle cx="600" cy="70" r="46" fill="#E9A426"/>
+<circle cx="600" cy="70" r="30" fill="#F2C14E"/>
+<ellipse cx="150" cy="70" rx="70" ry="22" fill="#fff" opacity=".85"/>
+<ellipse cx="330" cy="48" rx="55" ry="18" fill="#fff" opacity=".8"/>
+<rect x="230" y="150" width="260" height="150" fill="#FFF6E8" stroke="#26221C" stroke-width="5"/>
+<polygon points="210,155 360,80 510,155" fill="#C8452C" stroke="#26221C" stroke-width="5" stroke-linejoin="round"/>
+<rect x="330" y="220" width="60" height="80" fill="#2F7D5B" stroke="#26221C" stroke-width="5"/>
+<rect x="255" y="180" width="46" height="46" fill="#BFE0F2" stroke="#26221C" stroke-width="4"/>
+<rect x="420" y="180" width="46" height="46" fill="#BFE0F2" stroke="#26221C" stroke-width="4"/>
+<rect x="356" y="52" width="6" height="40" fill="#26221C"/>
+<polygon points="362,52 396,60 362,70" fill="#2F7D5B"/>
+<rect x="0" y="300" width="720" height="40" fill="#8FCB9B"/>
+<path d="M300 340 L350 300 L370 300 L340 340 Z" fill="#E9A426" stroke="#26221C" stroke-width="3"/>
+<circle cx="352" cy="272" r="12" fill="#8A5A3B"/>
+<path d="M340 284 h24 l4 26 h-32 z" fill="#C8452C"/>
+<circle cx="120" cy="290" r="10" fill="#2F7D5B"/><rect x="118" y="296" width="4" height="14" fill="#6B4A2F"/>
+<circle cx="610" cy="292" r="10" fill="#2F7D5B"/><rect x="608" y="298" width="4" height="14" fill="#6B4A2F"/>
+</svg>
+<div class="body">
+<p class="eyebrow">This week&rsquo;s story</p>
+<h2>The First Day</h2>
+<p class="who">Ruby Bridges — a six-year-old girl who walked into history.</p>
+<div class="levels" role="group" aria-label="Reading level">
+<button data-level="12" aria-pressed="true">Grades 1–2</button>
+<button data-level="34" aria-pressed="false">Grades 3–4</button>
+<button data-level="56" aria-pressed="false">Grades 5–6</button>
+</div>
+<button class="play" id="playBtn" type="button">&#9654;&nbsp; Listen <small>&middot; hear the story read aloud</small></button>
+<p class="tuesday">A brand-new story every Tuesday. <span id="nextTue"></span></p>
+<p class="trust">Free forever &middot; No accounts &middot; No ads &middot; For the whole family</p>
+</div>
+</div>
+<section>
+<h2 class="sec">How a story works</h2>
+<p class="sub">Every story is built the same way, so a child always knows what comes next.</p>
+<div class="steps">
+<div class="step"><div class="n">1</div><b>Listen</b><p>Press play and hear the story read aloud.</p></div>
+<div class="step"><div class="n">2</div><b>Read together</b><p>Follow along at your grade level, with a grown-up beside you.</p></div>
+<div class="step"><div class="n">3</div><b>Take the test</b><p>Five questions at the end. Earn your stars.</p></div>
+</div>
+</section>
+<section id="library">
+<h2 class="sec">The library</h2>
+<p class="sub">One hundred stories. Find a hero, an invention, or your age — then tap a cover to hear how its story begins.</p>
+<input class="search" id="search" type="search" placeholder="Search heroes and inventions..." aria-label="Search stories">
+<div class="chips" role="group" aria-label="Filter stories">
+<button data-f="all" aria-pressed="true">All stories</button>
+<button data-f="greats" aria-pressed="false">Great people</button>
+<button data-f="inventions" aria-pressed="false">Inventions</button>
+<button data-f="age6" aria-pressed="false">Ages 6–7</button>
+<button data-f="age8" aria-pressed="false">Ages 8–9</button>
+<button data-f="age10" aria-pressed="false">Ages 10–12</button>
+</div>
+<div class="grid" id="grid">
+<button class="card c1" type="button" data-cat="greats" data-age="age6" data-search="ruby bridges the first day" data-name="Ruby Bridges" data-title="The First Day" data-hook="On her first day of school, a little girl walked past a big, shouting crowd. She was only six years old. And she walked in anyway."><span class="art"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="28" width="44" height="26" fill="#FFF6E8" stroke="#26221C" stroke-width="3"/><polygon points="6,30 32,12 58,30" fill="#C8452C" stroke="#26221C" stroke-width="3" stroke-linejoin="round"/><rect x="27" y="40" width="10" height="14" fill="#2F7D5B" stroke="#26221C" stroke-width="2"/><rect x="15" y="34" width="8" height="8" fill="#BFE0F2" stroke="#26221C" stroke-width="2"/><rect x="41" y="34" width="8" height="8" fill="#BFE0F2" stroke="#26221C" stroke-width="2"/></svg></span><span class="txt"><h3>The First Day</h3><span class="name">Ruby Bridges</span><span class="tags">Great people · Ages 6–7</span></span></button>
+<button class="card c2" type="button" data-cat="greats" data-age="age8" data-search="martin luther king jr dream speech" data-name="Martin Luther King Jr." data-title="The Dream Speech" data-hook="The crowd was so big, you could not see the end of it — and one man was about to speak words the whole world would remember."><span class="art"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="8" width="36" height="22" rx="11" fill="#26221C"/><path d="M20 30v6a12 12 0 0 0 24 0v-6" fill="none" stroke="#26221C" stroke-width="3"/><line x1="32" y1="48" x2="32" y2="56" stroke="#26221C" stroke-width="3"/><line x1="24" y1="56" x2="40" y2="56" stroke="#26221C" stroke-width="3"/><circle cx="26" cy="19" r="2.5" fill="#E9A426"/><circle cx="32" cy="19" r="2.5" fill="#E9A426"/><circle cx="38" cy="19" r="2.5" fill="#E9A426"/></svg></span><span class="txt"><h3>The Dream Speech</h3><span class="name">Martin Luther King Jr.</span><span class="tags">Great people · Ages 8–9</span></span></button>
+<button class="card c3" type="button" data-cat="greats" data-age="age8" data-search="harriet tubman railroad freedom" data-name="Harriet Tubman" data-title="The Railroad to Freedom" data-hook="She walked through the dark woods at night, listening for owls — because an owl's call meant 'follow me to freedom.'"><span class="art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 26h20l3 26a4 4 0 0 1-4 4H23a4 4 0 0 1-4-4z" fill="#E9A426" stroke="#26221C" stroke-width="3"/><path d="M24 26V18a8 8 0 0 1 16 0v8" fill="none" stroke="#26221C" stroke-width="3"/><circle cx="32" cy="40" r="6" fill="#FFF6E8" stroke="#26221C" stroke-width="2"/><line x1="18" y1="12" x2="46" y2="12" stroke="#26221C" stroke-width="3"/></svg></span><span class="txt"><h3>The Railroad to Freedom</h3><span class="name">Harriet Tubman</span><span class="tags">Great people · Ages 8–9</span></span></button>
+<button class="card c4" type="button" data-cat="greats" data-age="age10" data-search="frederick douglass would not be silent" data-name="Frederick Douglass" data-title="The Man Who Would Not Be Silent" data-hook="He was not allowed to learn to read. So he taught himself — in secret."><span class="art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 16C26 10 16 10 10 14v34c6-4 16-4 22 2 6-6 16-6 22-2V14c-6-4-16-4-22 2z" fill="#FFF6E8" stroke="#26221C" stroke-width="3" stroke-linejoin="round"/><line x1="32" y1="16" x2="32" y2="50" stroke="#26221C" stroke-width="3"/><line x1="15" y1="22" x2="27" y2="22" stroke="#C8452C" stroke-width="2.5"/><line x1="15" y1="29" x2="27" y2="29" stroke="#C8452C" stroke-width="2.5"/><line x1="37" y1="22" x2="49" y2="22" stroke="#C8452C" stroke-width="2.5"/><line x1="37" y1="29" x2="49" y2="29" stroke="#C8452C" stroke-width="2.5"/></svg></span><span class="txt"><h3>The Man Who Would Not Be Silent</h3><span class="name">Frederick Douglass</span><span class="tags">Great people · Ages 10–12</span></span></button>
+<button class="card c5" type="button" data-cat="greats" data-age="age10" data-search="malcolm x voice would not quit" data-name="Malcolm X" data-title="A Voice That Would Not Quit" data-hook="In prison, he read every book he could find — and a new man walked out."><span class="art"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="36" width="40" height="7" rx="2" fill="#C8452C" stroke="#26221C" stroke-width="2"/><rect x="16" y="27" width="32" height="7" rx="2" fill="#E9A426" stroke="#26221C" stroke-width="2"/><rect x="20" y="18" width="24" height="7" rx="2" fill="#2F7D5B" stroke="#26221C" stroke-width="2"/><rect x="24" y="9" width="16" height="7" rx="2" fill="#1F3A5F" stroke="#26221C" stroke-width="2"/></svg></span><span class="txt"><h3>A Voice That Would Not Quit</h3><span class="name">Malcolm X</span><span class="tags">Great people · Ages 10–12</span></span></button>
+<button class="card c6" type="button" data-cat="greats" data-age="age10" data-search="medgar evers standing up mississippi" data-name="Medgar Evers" data-title="Standing Up in Mississippi" data-hook="Every day he drove down roads where danger waited, because he believed Mississippi could be fair."><span class="art"><svg viewBox="0 0 64 64" aria-hidden="true"><line x1="18" y1="8" x2="18" y2="56" stroke="#26221C" stroke-width="3"/><path d="M18 10c8-4 16 4 26 0v18c-10 4-18-4-26 0z" fill="#C8452C" stroke="#26221C" stroke-width="2" stroke-linejoin="round"/><path d="M24 18l3 3 5-4" fill="none" stroke="#fff" stroke-width="2"/></svg></span><span class="txt"><h3>Standing Up in Mississippi</h3><span class="name">Medgar Evers</span><span class="tags">Great people · Ages 10–12</span></span></button>
+<button class="card c7" type="button" data-cat="inventions" data-age="age6" data-search="garrett morgan traffic light saved lives" data-name="Garrett Morgan" data-title="The Light That Saved Lives" data-hook="Cars were crashing into each other at every corner. One man had an idea that would save thousands of lives."><span class="art"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="22" y="6" width="20" height="52" rx="9" fill="#26221C"/><circle cx="32" cy="17" r="6" fill="#C8452C"/><circle cx="32" cy="32" r="6" fill="#E9A426"/><circle cx="32" cy="47" r="6" fill="#2F7D5B"/></svg></span><span class="txt"><h3>The Light That Saved Lives</h3><span class="name">Garrett Morgan</span><span class="tags">Invention · Ages 6–7</span></span></button>
+<button class="card c8" type="button" data-cat="inventions" data-age="age8" data-search="madam cj walker cream empire hair" data-name="Madam C.J. Walker" data-title="The Cream That Built an Empire" data-hook="Her hair was falling out — and no one sold anything to help. So she made her own."><span class="art"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="18" y="22" width="28" height="34" rx="6" fill="#E9A426" stroke="#26221C" stroke-width="3"/><rect x="22" y="12" width="20" height="10" rx="3" fill="#26221C"/><rect x="24" y="34" width="16" height="12" rx="2" fill="#FFF6E8" stroke="#26221C" stroke-width="2"/></svg></span><span class="txt"><h3>The Cream That Built an Empire</h3><span class="name">Madam C.J. Walker</span><span class="tags">Invention · Ages 8–9</span></span></button>
+<button class="card c9" type="button" data-cat="inventions" data-age="age6" data-search="george washington carver peanut man" data-name="George Washington Carver" data-title="The Peanut Man" data-hook="The soil was worn out and the farmers were poor. One man looked at a peanut and saw a future."><span class="art"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="26" cy="34" rx="9" ry="15" fill="#D9A05B" stroke="#26221C" stroke-width="3" transform="rotate(-18 26 34)"/><ellipse cx="40" cy="30" rx="9" ry="15" fill="#E9C48A" stroke="#26221C" stroke-width="3" transform="rotate(14 40 30)"/><path d="M32 12c4 8 4 14 0 20" fill="none" stroke="#2F7D5B" stroke-width="3"/></svg></span><span class="txt"><h3>The Peanut Man</h3><span class="name">George Washington Carver</span><span class="tags">Invention · Ages 6–7</span></span></button>
+<button class="card c10" type="button" data-cat="greats" data-age="age8" data-search="katherine johnson counted stars nasa" data-name="Katherine Johnson" data-title="The Woman Who Counted the Stars" data-hook="The rocket men could not do the math. So they called the woman who could."><span class="art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6c6 10 8 18 8 26l6 10-10-2c-2 4-4 8-4 12-1-4-3-8-5-12l-9 2 6-10c0-8 2-16 8-26z" fill="#C8452C" stroke="#26221C" stroke-width="2.5" stroke-linejoin="round"/><circle cx="32" cy="24" r="5" fill="#FFF6E8" stroke="#26221C" stroke-width="2"/><path d="M28 52c1 3 2 5 4 6 2-1 3-3 4-6" fill="#E9A426" stroke="#26221C" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="txt"><h3>The Woman Who Counted the Stars</h3><span class="name">Katherine Johnson</span><span class="tags">Great people · Ages 8–9</span></span></button>
+</div>
+<p class="count">Showing 10 of 100 stories — the library opens with 100 stories at launch.</p>
+<div class="preview" id="preview">
+<h3 id="pvTitle">Tap a cover to hear how its story begins</h3>
+<p class="hook" id="pvHook">Every story on this site starts the same way — with a first line that grabs you and will not let go.</p>
+<p id="pvNote">Pick any hero above. This is how every story begins.</p>
+</div>
+</section>
+<section id="story">
+<h2 class="sec">Read this week&rsquo;s story</h2>
+<p class="sub">The First Day — Ruby Bridges. The same story, in words for your grade.</p>
+<div class="story"><div class="body">
+<div class="levels" role="group" aria-label="Reading level">
+<button data-level="12" aria-pressed="true">Grades 1–2</button>
+<button data-level="34" aria-pressed="false">Grades 3–4</button>
+<button data-level="56" aria-pressed="false">Grades 5–6</button>
+</div>
+<div class="storytext" id="storyText"></div>
+<button class="play" id="playBtn2" type="button" style="margin-top:6px">&#9654;&nbsp; Listen <small>&middot; hear the story read aloud</small></button>
+<div class="factbox">
+<h3>Did you know?</h3>
+<ul>
+<li>Ruby was 6 years old on her first day at William Frantz Elementary School.</li>
+<li>Four U.S. marshals walked with Ruby to keep her safe.</li>
+<li>For a whole year, Ruby was the only student in her classroom. Her teacher was Barbara Henry.</li>
+</ul>
+</div>
+<div class="quiz" id="quiz">
+<h3>Show What You Know</h3>
+<p class="sub" style="margin-bottom:0">Five questions about Ruby&rsquo;s story. Get a star for every right answer.</p>
+<div id="quizBox"></div>
+</div>
+</div></div>
+</section>
+<div class="tues">
+<h2>A new story every Tuesday</h2>
+<p>One hundred stories at launch — every Black invention, and all the greats. A brand-new story joins the library every Tuesday, forever free.</p>
+</div>
+<footer>
+<p><b>Sam Mac Black History</b> — free Black history stories for children in grades 1–6, and the families who read beside them.</p>
+<p style="margin-top:8px">Every story is checked against BlackPast and Smithsonian standards. The struggle is told honestly, and so is the gift each hero gave us. <b>Free. No accounts. No ads. No sign-up — ever.</b></p>
+</footer>
+</div>
+<script>
+var stories={
+"12":["On her first day of school, a little girl walked past a big, shouting crowd. She was only six years old. And she walked in anyway.","Long ago, in New Orleans, Black children and white children had to go to different schools. The law said they must stay apart. That was not fair.","Ruby was six. She liked school. She liked to learn new things.","People were angry that Ruby would go to their school. They shouted mean words. Ruby felt scared. But she kept walking. Every day, brave men called marshals walked with her to keep her safe.","Ruby walked into her school. She sat in her classroom. She learned her lessons. Her teacher, Mrs. Henry, taught her with love.","Because Ruby was brave, schools opened their doors to all children. Today, kids of every color learn side by side. One brave little girl changed everything."],
+"34":["On the morning of November 14, 1960, six-year-old Ruby Bridges walked toward her new school in New Orleans — past a shouting crowd, with four U.S. marshals walking beside her.","In those days, Black children and white children in the South went to separate schools. The law said they had to stay apart. The United States Supreme Court had said that was wrong — but in New Orleans, the schools were still separate.","Ruby was a bright, cheerful girl who loved school. When her family was asked if she would be one of the first Black children to go to a white school, her parents said yes.","On that first day, angry crowds shouted at Ruby. She was afraid, but she kept walking. The marshals stayed with her every day. Inside the school, her teacher, Barbara Henry, welcomed her — and taught her alone, because the other children stayed home.","Ruby came back the next day. And the next. Bit by bit, other children returned too.","Because Ruby kept walking, school doors opened for children of every color. Today, millions of kids learn side by side — and it started with one brave six-year-old."],
+"56":["November 14, 1960. New Orleans, Louisiana. A six-year-old girl named Ruby Bridges walked up the steps of the William Frantz Elementary School, past a crowd of angry protesters, escorted by four federal marshals. She was about to become the first Black child to attend an all-white elementary school in the South.","For years, Black and white children in the South had been sent to separate schools. In 1954, the Supreme Court ruled in Brown v. Board of Education that separate schools were unfair and against the law. But six years later, many schools in Louisiana still had not changed.","Ruby was chosen to help change that. She was a good student, and her parents believed in her. Her mother walked with her that morning. The marshals were there to keep her safe.","The crowds shouted. White parents pulled their children out of the school. For a whole year, Ruby was the only student in her classroom — just her and her teacher, Barbara Henry, who taught her with kindness and care.","Ruby never missed a day. Slowly, other families brought their children back. The school stayed open — and it stayed open to everyone.","Ruby Bridges showed the world that courage is not about being unafraid. It is about walking forward anyway. Because she did, children of every color now learn together — and she still teaches children today about kindness, fairness, and standing up for what is right."]
+};
+var level="12";
+function renderStory(){var box=document.getElementById("storyText");box.innerHTML=stories[level].map(function(p){return "<p>"+p+"</p>";}).join("");}
+renderStory();
+function syncLevels(){document.querySelectorAll(".levels").forEach(function(g){g.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-level")===level?"true":"false");});});}
+document.querySelectorAll(".levels button").forEach(function(btn){btn.addEventListener("click",function(){level=btn.getAttribute("data-level");stopSpeech();renderStory();syncLevels();});});
+var speaking=false;
+function stopSpeech(){if("speechSynthesis" in window){window.speechSynthesis.cancel();}speaking=false;updatePlayButtons();}
+function updatePlayButtons(){var label=speaking?"■ Stop listening":"▶ Listen · hear the story read aloud";document.getElementById("playBtn").textContent=label;document.getElementById("playBtn2").textContent=label;}
+function toggleSpeech(){if(!("speechSynthesis" in window)){document.getElementById("storyText").insertAdjacentHTML("afterend","<p style='font-weight:700;margin-top:8px'>Your device cannot read aloud here — ask a grown-up to read the story with you.</p>");return;}if(speaking){stopSpeech();return;}var u=new SpeechSynthesisUtterance(stories[level].join(" "));u.rate=0.9;u.onend=function(){speaking=false;updatePlayButtons();};speaking=true;updatePlayButtons();window.speechSynthesis.speak(u);}
+document.getElementById("playBtn").addEventListener("click",toggleSpeech);
+document.getElementById("playBtn2").addEventListener("click",toggleSpeech);
+var questions=[
+{q:"What was the problem at the start of Ruby's story?",opts:["Black children and white children had to go to different schools.","Ruby lost her lunchbox.","School was closed because of rain."],a:0,why:"The law kept Black and white children in different schools — and that was not fair."},
+{q:"What hard thing did Ruby face?",opts:["Crowds shouted at her on her first day.","She forgot her homework.","Her bus broke down."],a:0,why:"Angry crowds shouted at her — but she kept walking."},
+{q:"What did Ruby give us?",opts:["She helped open school doors to all children.","She built a new school.","She wrote a new law."],a:0,why:"Because she kept walking, children of every color learn together today."},
+{q:"How old was Ruby on her first day?",opts:["6 years old","10 years old","16 years old"],a:0,why:"She was only six — the same age as many first graders!"},
+{q:"What would YOU do if you saw someone being treated unfairly?",opts:["Speak up, kindly.","Stand beside them.","Tell a grown-up."],a:-1,why:"There is no wrong answer here — being brave looks different for everyone."}
+];
+var qi=0,stars=0;
+function renderQ(){var box=document.getElementById("quizBox");if(qi>=questions.length){box.innerHTML='<div class="finish"><div class="stars">'+"★".repeat(stars)+"☆".repeat(5-stars)+'</div><p><b>You did it! You know Ruby&rsquo;s story.</b><br>You earned '+stars+' out of 5 stars.</p><div class="row"><button type="button" id="againBtn">Listen again</button><button type="button" class="ghost" id="pickBtn">Pick another story</button></div></div>';document.getElementById("againBtn").addEventListener("click",function(){document.getElementById("story").scrollIntoView({behavior:"smooth"});toggleSpeech();});document.getElementById("pickBtn").addEventListener("click",function(){document.getElementById("library").scrollIntoView({behavior:"smooth"});});return;}var qu=questions[qi];var html='<p class="q">Question '+(qi+1)+' of 5: '+qu.q+'</p>';qu.opts.forEach(function(o,i){html+='<button type="button" class="opt" data-i="'+i+'">'+o+'</button>';});html+='<p class="feedback" id="fb"></p>';box.innerHTML=html;box.querySelectorAll(".opt").forEach(function(b){b.addEventListener("click",function(){var picked=parseInt(b.getAttribute("data-i"),10);var right=(qu.a===-1)||(picked===qu.a);if(right){stars++;}box.querySelectorAll(".opt").forEach(function(x){x.disabled=true;var xi=parseInt(x.getAttribute("data-i"),10);if(qu.a>=0&&xi===qu.a){x.classList.add("correct");}else if(xi===picked&&!right){x.classList.add("wrong");}});document.getElementById("fb").textContent=(right?"★ Yes! ":"Good try — ")+qu.why;var nb=document.createElement("button");nb.type="button";nb.className="nextbtn";nb.textContent=(qi===questions.length-1)?"See my stars":"Next question";nb.addEventListener("click",function(){qi++;renderQ();});box.appendChild(nb);});});}
+renderQ();
+var currentFilter="all";
+function applyFilter(){var q=document.getElementById("search").value.toLowerCase();document.querySelectorAll(".card").forEach(function(c){var okCat=(currentFilter==="all")||(c.getAttribute("data-cat")===currentFilter)||(c.getAttribute("data-age")===currentFilter);var okQ=!q||c.getAttribute("data-search").indexOf(q)>-1;c.classList.toggle("hidden",!(okCat&&okQ));});}
+document.getElementById("search").addEventListener("input",applyFilter);
+document.querySelectorAll(".chips button").forEach(function(b){b.addEventListener("click",function(){currentFilter=b.getAttribute("data-f");document.querySelectorAll(".chips button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});applyFilter();});});
+document.querySelectorAll(".card").forEach(function(c){c.addEventListener("click",function(){document.getElementById("pvTitle").textContent=c.getAttribute("data-title")+" — "+c.getAttribute("data-name");document.getElementById("pvHook").textContent="\u201C"+c.getAttribute("data-hook")+"\u201D";document.getElementById("pvNote").textContent="This is how every story begins — with a first line that grabs you. The full story is in the library, read aloud at your grade level, with a test at the end.";document.getElementById("preview").scrollIntoView({behavior:"smooth",block:"center"});});});
+(function(){var d=new Date();var day=d.getDay();var add=(2-day+7)%7||7;d.setDate(d.getDate()+add);var months=["January","February","March","April","May","June","July","August","September","October","November","December"];document.getElementById("nextTue").textContent="Next new story: Tuesday, "+months[d.getMonth()]+" "+d.getDate()+", "+d.getFullYear()+".";})();
+</script>
+</body>
+</html>
